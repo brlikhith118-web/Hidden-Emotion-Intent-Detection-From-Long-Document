@@ -1,0 +1,12 @@
+node_modules/
+data/raw/
+data/processed/
+models/
+.venv/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
